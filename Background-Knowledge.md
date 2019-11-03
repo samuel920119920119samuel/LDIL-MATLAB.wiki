@@ -20,3 +20,16 @@
     * [GNU Radio Chinese Tutorial](http://www.ettus.com.cn/peixun/27/#h12)
     * [GNU Radio Tutorials](https://files.ettus.com/tutorials/labs/Lab_1-5.pdf)
 * [SAIL](https://www.sigmobile.org/mobisys/2014/pdfMainConference/sys284-mariakakisP.pdf)
+## MATLAB
+### Commom problems when using MATLAB
+* [Can't start MALTAB](https://www.mathworks.com/matlabcentral/answers/98599-why-will-matlab-not-start-up-properly-on-my-linux-or-unix-based-system)
+* Make sure the user who run MATLAB has the username in MATLAB setting (It will be asked when installing MATLAB) 
+### Coding Part
+* [Matlab GA](https://www.mathworks.com/discovery/genetic-algorithm.html)
+* [Matlab find Local minimum](https://www.mathworks.com/help/gads/examples/hybrid-scheme-in-the-genetic-algorithm.html)
+* [Open source Gradient Descent Library](https://github.com/hiroyuki-kasai/GDLibrary)
+    * MATLAB doesn't provide the GD library
+* [CSI preprocessing](http://xinqiu.me/2016/03/12/csi-start/)
+    * The unit in essay is dBm but the unit in CSI Tool is dB
+    * This article provides a way that can convert to dBm but we're not sure if it is correct (at least the result change to negative just same as essay) 
+    * We didn't use it in our implementaion
